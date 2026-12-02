@@ -53,12 +53,9 @@ University of Engineering and Technology (UET), Lahore, Pakistan
 - Machine Learning
 - Problem Solving
 
-## 🚀 My Projects
+
 
 - ## 🚀 My Projects
-
-## 🚀 My Projects
-
 ### 🔄 1. Skills Swap
 A skill-sharing platform designed to connect individuals, exchange knowledge, and help people learn new skills from one another.
 
