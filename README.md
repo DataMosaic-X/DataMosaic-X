@@ -55,10 +55,24 @@ University of Engineering and Technology (UET), Lahore, Pakistan
 
 ## 🚀 My Projects
 
-- 💰 SpendWise – Personal Expense Tracker
-- 📍 GPS Tracking Application
-- 📊 Academic Data Analysis Projects
+- ## 🚀 My Projects
 
+### 🔄 Skills Swap
+A platform focused on connecting people to share skills, exchange knowledge, and learn from each other.
+
+**Status:** Currently In Progress
+
+### 📍 GPS Tracking Application
+A GPS-based application developed to track and display location information using Python, Flask, SQLite, HTML, CSS, and Leaflet.
+
+**Status:** Developed
+
+### 💡 Intelia
+A technology-based project showcasing my interest in software development and innovative solutions.
+
+**Status:** Project
+
+---
 ## 🤝 Connect With Me
 
 - 💼 LinkedIn: [Visit My LinkedIn](YOUR_LINKEDIN_URL)
