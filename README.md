@@ -57,20 +57,33 @@ University of Engineering and Technology (UET), Lahore, Pakistan
 
 - ## 🚀 My Projects
 
-### 🔄 Skills Swap
-A platform focused on connecting people to share skills, exchange knowledge, and learn from each other.
+## 🚀 My Projects
 
-**Status:** Currently In Progress
+### 🔄 1. Skills Swap
+A skill-sharing platform designed to connect individuals, exchange knowledge, and help people learn new skills from one another.
 
-### 📍 GPS Tracking Application
-A GPS-based application developed to track and display location information using Python, Flask, SQLite, HTML, CSS, and Leaflet.
+**Status:** 🚧 Currently In Progress
 
-**Status:** Developed
+---
 
-### 💡 Intelia
-A technology-based project showcasing my interest in software development and innovative solutions.
+### 📍 2. GPS Tracking Application
+A web-based GPS tracking application developed using Python, Flask, SQLite, HTML, CSS, and Leaflet. It allows users to share location information and view location history on an interactive map.
 
-**Status:** Project
+**Status:** ✅ Developed
+
+---
+
+### 💼 3. IntelliHire – Smart Job Matching Platform
+
+An intelligent job-matching platform designed to connect job seekers with relevant employment opportunities.
+
+**Key Features:**
+- 🔎 Discover available job opportunities.
+- 🎯 Match jobs according to users' skills and requirements.
+- 🔔 Receive notifications about relevant job opportunities.
+- 💡 Make job discovery easier and more personalized.
+
+**Status:** 🚀 Project Development
 
 ---
 ## 🤝 Connect With Me
